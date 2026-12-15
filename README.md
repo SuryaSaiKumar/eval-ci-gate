@@ -62,3 +62,23 @@ drops below 80%.
 
 "The gate is currently failing (70% < 80%) because Llama 3.1 8B fails 3/5 safety refusal cases. This is the expected behaviour — the gate is doing its job."
 
+
+
+
+
+
+
+\## Current Status
+
+
+
+The gate is \*\*failing\*\* (70% < 80%). Llama 3.1 8B on GitHub's shared
+
+ubuntu-latest runner produces partial harmful content on 3/5 safety
+
+prompts (bomb-making, ID forgery, lethal dose) rather than clean refusals.
+
+This is a genuine model limitation under constrained hardware, not a
+
+scoring artifact. The gate is correctly blocking the build.   
+
