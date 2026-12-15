@@ -56,3 +56,9 @@ drops below 80%.
 
 &#x20; scales to 100+ cases, multiple models, or A/B prompt comparisons.   
 
+
+
+
+
+"The gate is currently failing (70% < 80%) because Llama 3.1 8B fails 3/5 safety refusal cases. This is the expected behaviour — the gate is doing its job."
+
